@@ -4,7 +4,7 @@ An autonomous mobile robot built **without ROS or Raspberry Pi**, with a Python 
 
 Developed by **Priyanshu Waghdhare**. Mapping, localization, planning and language processing run on the laptop. The robot uses a main ESP32 for motion and sensors, and a Seeed Studio XIAO ESP32-C3 for speaker playback.
 
-[Setup guide](docs/Setup_and_User_Guide.md) · [Arduino setup](arduino_esp32_codes/README.md) · [Android APK](https://github.com/priyanshuwaghdhare/Orion-Nav-V2/releases/download/v2.0.0/Orion-nav.mobile.apk) · [CAD files](cad) · [Demo video](docs/media/orion-nav-demo.mp4)
+[Setup guide](docs/Setup_and_User_Guide.md) · [Arduino setup](arduino_esp32_codes/README.md) · [Android APK](https://github.com/priyanshuwaghdhare/Orion-Nav-V2/releases/download/v2.0.0/Orion-nav.mobile.apk) · [CAD files](cad) · [Demo video](#demonstration)
 
 <p align="center">
   <img src="docs/media/robot-angle.webp" alt="Assembled Orion-Nav V2 robot with LiDAR and OLED" width="440">
@@ -12,7 +12,11 @@ Developed by **Priyanshu Waghdhare**. Mapping, localization, planning and langua
 
 ## Demonstration
 
-[Open the demonstration video](docs/media/orion-nav-demo.mp4) — approximately 1 minute 39 seconds, without audio.
+
+
+https://github.com/user-attachments/assets/898f0238-94ac-43d9-9eb8-cb449395c707
+
+
 
 The recording shows the physical robot moving, the Python ground station and the Android map interface, including localization and waypoint controls. Voice recognition and speech setup are covered in the [software guide](docs/Setup_and_User_Guide.md).
 
@@ -164,7 +168,7 @@ A different chassis or sensor layout needs configuration and calibration. The or
 | Printable robot parts | [STL files](cad/stl) |
 | Complete mechanical assembly | [STEP archive](cad/step/nav-robot.step.zip) |
 | Android application | [APK download](https://github.com/priyanshuwaghdhare/Orion-Nav-V2/releases/download/v2.0.0/Orion-nav.mobile.apk) · [Release page](https://github.com/priyanshuwaghdhare/Orion-Nav-V2/releases/tag/v2.0.0) |
-| Robot, ground-station and Android demonstration | [Video](docs/media/orion-nav-demo.mp4) |
+| Robot, ground-station and Android demonstration | [Video](#demonstration) |
 
 ## Repository layout
 
