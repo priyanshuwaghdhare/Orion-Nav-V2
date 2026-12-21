@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Orion-Nav: downloaded AI and speech models
+/models/
+
+# Local phone pairing identity and certificates
+/data/phone-station/
+
+# Sensor recordings and generated diagnostic reports
+/recordings/
+/sensor_report.json
+/orion_voice_debug.txt
+
+# Saved environment maps
+*.orionmap
+
+# Generated speaker test recording
+/companion_test.wav
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
