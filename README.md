@@ -10,3 +10,11 @@ Start with the hardware connections, then follow the software setup and operatin
 - [Hardware guide — PDF](docs/Orion_Nav_V2_Hardware_Connections.pdf)
 - [Setup and user guide — PDF](docs/Orion_Nav_V2_Setup_Configuration_and_Operation_Guide.pdf)
 - [Architecture diagrams and documentation index](docs/README.md)
+
+## Android application
+
+[Download Orion-Nav Mobile APK](https://github.com/priyanshuwaghdhare/Orion-Nav-V2/releases/download/v2.0.0/Orion-nav.mobile.apk)
+
+Connect the phone and laptop to the same Wi-Fi network, then pair the application through **Orion Chat** in the ground station.
+
+The Android application is distributed as a prebuilt APK. Android source code is not included.
