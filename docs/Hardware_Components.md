@@ -23,7 +23,7 @@ The images below are supplied component references. Board layouts and purchased 
 | TB6612FNG dual motor driver | 1 | Independent left/right motor drive |
 | MAX98357A amplifier | 1 | Speaker output |
 | Reused speaker driver and enclosure | 1 | Speech and sound playback |
-| Battery assembly | 1 | Robot power |
+| Battery assembly | 1 pack, three cells | Approximately 12 V supply; 3.7 V, 2200 mAh per cell |
 | 12 V-to-5 V buck converter | 1 | Regulated electronics supply |
 | Power toggle switch | 1 | Main power switching |
 | M2 × 6 mm screws | As required | Assembly fastening |
@@ -97,7 +97,9 @@ The images below are supplied component references. Board layouts and purchased 
 
 ### TB6612FNG dual motor driver
 
-**Quantity:** 1. Drives the left and right motors independently using direction and PWM signals from the main ESP32. It is a separate component from the audio amplifier. A driver photograph is not included in this image set; see the [wiring guide](Orion_Nav_V2_Hardware_Connections.md) for its connections.
+<img src="assets/hardware/tb6612fng-motor-driver.webp" alt="TB6612FNG dual motor driver reference" width="240">
+
+**Quantity:** 1. Drives the left and right motors independently using direction and PWM signals from the main ESP32. It is a separate component from the MAX98357A audio amplifier. See the [wiring guide](Orion_Nav_V2_Hardware_Connections.md) for motor supply, logic supply, direction, PWM and standby connections.
 
 ## Audio system
 
@@ -123,7 +125,9 @@ Connect the two driver wires to the amplifier's two speaker output terminals. Ne
 
 <img src="assets/hardware/battery-holder.webp" alt="Battery assembly reference" width="240">
 
-**Quantity:** 1 assembly. The supplied image shows three cylindrical cells in a holder. Cell chemistry, capacity, pack wiring, protection and charging arrangement are not specified here. The electrical design uses a nominal 12 V battery rail; confirm the actual pack specifications before reproducing it.
+**Quantity:** 1 pack containing three cells. Each cell is rated **3.7 V nominal, 2200 mAh**. The assembled pack is described as approximately **12 V**. Three cells in series (3S) give **11.1 V nominal** and retain a capacity of **2200 mAh**; series connection adds voltage, not capacity.
+
+Cell chemistry, protection circuitry and charging arrangement are not specified here. The approximately 12 V description is a supply class, not an exact voltage throughout discharge.
 
 ### 12 V-to-5 V buck converter
 
@@ -170,3 +174,4 @@ The original wheel-centre track width is 123 mm. Encoder calibration is 1053 cou
 Use the [hardware connection guide](Orion_Nav_V2_Hardware_Connections.md) for the full pin map, battery divider, grounding, power distribution and capacitor connections. It also covers the UART connection between the main ESP32 and XIAO, the XIAO I2S connection to the amplifier, and Wi-Fi reset operation.
 
 The buck converter supplies the regulated 5 V rail. Signal and logic supply voltages must follow the individual board requirements in the wiring guide. Keep the main controller and audio-controller sketches together with their supporting files when following the [Arduino setup instructions](../arduino_esp32_codes/README.md).
+
