@@ -1,0 +1,54 @@
+# Orion-Nav V2 runtime requirements
+# Target: Windows x64, CPython 3.11.
+# PyAV uses 18.1.1: the fixed patch for withdrawn/yanked version 18.1.0.
+# Install: .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+# Includes all direct imports and their runtime dependency closure.
+# Excludes model weights, Ollama, Android APK and optional test/development tools.
+
+# Packages imported directly by Orion's production code
+PySide6==6.11.2
+numpy==2.4.6
+scipy==1.17.1
+faster-whisper==1.2.1
+piper-tts==1.8.0
+onnxruntime==1.31.1
+cryptography==50.0.2
+
+# Qt bindings required by PySide6
+PySide6_Addons==6.11.2
+PySide6_Essentials==6.11.2
+shiboken6==6.11.2
+
+# Speech recognition inference, recording decode and text tokenization
+ctranslate2==4.9.0
+av==18.1.1
+tokenizers==0.23.3
+
+# Model cache, downloads and progress reporting
+huggingface-hub==2.4.0
+hf-xet==1.8.0
+filelock==4.0.12
+fsspec==2026.9.0
+tqdm==4.70.1
+colorama==0.4.6; sys_platform == 'win32'
+
+# Network/download dependencies required by the model client
+click==8.5.1
+httpx2==2.16.0
+httpcore2==2.16.0
+anyio==4.16.0
+h11==0.16.0
+idna==3.20
+truststore==0.10.5
+
+# Model configuration, serialization and package metadata
+PyYAML==6.0.3
+flatbuffers==25.12.19
+protobuf==7.36.2
+packaging==26.3
+typing_extensions==4.16.0
+
+# Piper path handling and cryptography's native interface
+pathvalidate==3.3.1
+cffi==2.1.1
+pycparser==3.12
