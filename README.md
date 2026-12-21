@@ -77,11 +77,15 @@ The robot requires the laptop ground station for this navigation and AI implemen
 | LiDAR | LDROBOT STL-19P / D500 kit. |
 | Drive | Two N20 12 V geared motors with encoders and 34 mm wheels. |
 | Motor driver | TB6612FNG. |
+| Chassis support | Two ball caster wheels and two N20 motor holders. |
 | IMU | MPU6050. |
-| Display and setup reset | OLED display and TTP223 touch module. |
-| Speaker system | MAX98357A amplifier and 4-ohm, 5 W speaker. |
+| Display and setup reset | 1.3-inch OLED and TTP223 touch module for resetting saved Wi-Fi credentials. |
+| Speaker system | MAX98357A amplifier and a repurposed speaker driver in its original enclosure, with the Bluetooth circuit removed. |
 | Power | Nominal 12 V battery rail and REES52 12 V-to-5 V buck converter, with 3.3 V-compatible logic connections as specified in the wiring guide. |
 | Structure | Printed chassis stages, battery case and lid; complete STEP assembly and individual STL files are included. |
+| Fasteners | M2 × 6 mm screws, M2 hex nuts and 11 M2 brass inserts, 4 mm long. |
+
+See the [illustrated hardware components guide](docs/Hardware_Components.md) for component images, quantities and assembly details.
 
 Use the [hardware connection guide](docs/Orion_Nav_V2_Hardware_Connections.md) for pin assignments, power distribution, voltage divider and capacitor connections. GPIO numbers refer to board labels, not physical positions along the 38-pin header.
 
@@ -161,6 +165,7 @@ A different chassis or sensor layout needs configuration and calibration. The or
 
 | Resource | Link |
 | --- | --- |
+| Hardware components, images and assembly details | [Illustrated guide](docs/Hardware_Components.md) |
 | Hardware wiring and pin configuration | [Markdown guide](docs/Orion_Nav_V2_Hardware_Connections.md) · [PDF](docs/Orion_Nav_V2_Hardware_Connections.pdf) |
 | Arduino board package, libraries and flashing | [Arduino setup](arduino_esp32_codes/README.md) |
 | Python installation, tuning and operating steps | [Markdown guide](docs/Setup_and_User_Guide.md) · [PDF](docs/Orion_Nav_V2_Setup_Configuration_and_Operation_Guide.pdf) |
@@ -186,3 +191,4 @@ Models, `.venv`, phone pairing identities, private maps and sensor recordings ar
 ## License and attribution
 
 See [LICENSE](LICENSE) for the project license. External libraries, model weights and voice datasets have their own terms; see [VOICE_CREDITS.md](VOICE_CREDITS.md) for the companion voice attribution.
+

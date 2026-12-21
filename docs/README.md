@@ -4,6 +4,9 @@ Follow the setup guide in order: install the Python environment, connect the rob
 
 ## Guides
 
+- [Illustrated hardware components](Hardware_Components.md) — component images, quantities, the reused speaker, mechanical parts and fasteners.
+- [Hardware wiring and pin assignments](Orion_Nav_V2_Hardware_Connections.md).
+
 - [Setup and user guide](Setup_and_User_Guide.md) — installation commands, configuration, LiDAR orientation, Wi-Fi, mapping, localization, waypoints, missions, local AI and Android pairing.
 - [PDF guide](Orion_Nav_V2_Setup_Configuration_and_Operation_Guide.pdf).
 - [Editable Word guide](Orion_Nav_V2_Setup_Configuration_and_Operation_Guide.docx).
@@ -33,3 +36,4 @@ Choose a mapped starting area where the LiDAR can see several recognizable walls
 ## Android application
 
 Download the APK from this repository’s Releases section. Android source code is not included. Pair it through Orion Chat on the ground station after the laptop setup is complete.
+
