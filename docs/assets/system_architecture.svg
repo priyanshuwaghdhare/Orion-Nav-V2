@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#1763a2"/></marker></defs>
+<rect width="1600" height="1060" fill="white"/>
+<g fill="none" stroke="#929da7" stroke-width="4" stroke-dasharray="12 10">
+<path d="M800 180V320"/><path d="M680 460L370 700"/><path d="M920 460L1230 700"/>
+</g>
+<g fill="#57636e" font-family="Arial,sans-serif" font-size="25" text-anchor="middle">
+<text x="865" y="260">Wi-Fi</text><text x="470" y="555">Wi-Fi</text><text x="1150" y="555">Wi-Fi</text><text x="1150" y="588">both boards</text>
+</g>
+<g fill="none" stroke="#1763a2" stroke-width="4" marker-start="url(#arrow)" marker-end="url(#arrow)">
+<path d="M560 100H150V640L260 700"/>
+<path d="M370 900V960H1230V900"/>
+</g>
+<g fill="#1763a2" font-family="Arial,sans-serif" font-size="25">
+<text x="190" y="310">Phone → laptop</text><text x="190" y="345">Voice / commands</text>
+<text x="190" y="405">Laptop → phone</text><text x="190" y="440">Map / status / replies</text>
+<text x="800" y="1005" text-anchor="middle">Laptop → robot: drive commands / speech</text>
+<text x="800" y="1040" text-anchor="middle">Robot → laptop: LiDAR / telemetry / battery</text>
+</g>
+<g stroke="#36576f" stroke-width="3">
+<rect x="560" y="30" width="480" height="150" rx="22" fill="#edf3f8"/>
+<rect x="600" y="320" width="400" height="140" rx="22" fill="#fff2cf"/>
+<rect x="70" y="700" width="600" height="200" rx="22" fill="#dceaf5"/>
+<rect x="930" y="700" width="600" height="200" rx="22" fill="#e7f2e7"/>
+</g>
+<g fill="#152b3a" font-family="Arial,sans-serif" text-anchor="middle">
+<text x="800" y="83" font-size="34" font-weight="bold">Android phone</text><text x="800" y="125" font-size="26">Microphone / map / controls</text>
+<text x="800" y="375" font-size="34" font-weight="bold">Wi-Fi router</text><text x="800" y="417" font-size="26">Shared local network</text>
+<text x="370" y="755" font-size="34" font-weight="bold">Laptop ground station</text><text x="370" y="805" font-size="26">Mapping / localization / planning</text><text x="370" y="848" font-size="26">Whisper / Ollama / Piper</text>
+<text x="1230" y="755" font-size="34" font-weight="bold">Orion-Nav robot</text><text x="1230" y="805" font-size="26">Main ESP32 + XIAO ESP32-C3</text><text x="1230" y="848" font-size="26">Sensors / motors / speaker</text>
+</g>
+</svg>
